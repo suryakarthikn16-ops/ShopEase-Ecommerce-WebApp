@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 
-const API = "http://localhost:5000";
+const API = "https://shopease-ecommerce-webapp.onrender.com";
 
 function Orders() {
   const navigate = useNavigate();
